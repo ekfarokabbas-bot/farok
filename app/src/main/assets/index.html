@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مصغّر PDF | الأستاذ فاروق عباس المحامي</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f4f7;--card:#fff;--fg:#14202e;--mut:#667085;--ac:#14305a;--ac2:#1d4580;--gold:#b8975a;--bd:#dfe3ea;--soft:#f7f8fa;--ok:#157347;--er:#c0392b;--hd1:#0f2444;--hd2:#1b3d70;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f141b;--card:#18202b;--fg:#eef1f6;--mut:#98a2b3;--ac:#c9a96a;--ac2:#d8bb82;--bd:#2a3442;--soft:#1d2733;--ok:#4cc38a;--er:#ff7b6b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f141b;--card:#18202b;--fg:#eef1f6;--mut:#98a2b3;--ac:#c9a96a;--ac2:#d8bb82;--bd:#2a3442;--soft:#1d2733;--ok:#4cc38a;--er:#ff7b6b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif}
+header{background:linear-gradient(135deg,var(--hd1),var(--hd2));color:#fff;padding:22px 16px 56px;border-bottom:3px solid var(--gold)}
+.brand{max-width:560px;margin:0 auto;display:flex;align-items:center;gap:14px}
+.brand svg{flex:none;width:68px;height:68px}
+.brand b{display:block;font-size:1.25rem;letter-spacing:.2px}
+.brand span{display:block;color:#d9c08c;font-size:.9rem}
+main{max-width:560px;margin:-36px auto 0;padding:0 16px 28px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:22px;box-shadow:0 10px 30px rgba(15,36,68,.10)}
+h1{font-size:1.15rem;margin:0 0 2px}.sub{color:var(--mut);font-size:.88rem;margin:0 0 18px}
+.step{display:flex;align-items:center;gap:8px;font-weight:600;margin:18px 0 8px}
+.step i{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ac);color:#fff;font:600 .8rem system-ui;font-style:normal}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .step i{color:#14202e}}
+:root[data-theme="dark"] .step i{color:#14202e}
+.drop{display:block;text-align:center;border:2px dashed var(--bd);border-radius:12px;padding:24px 12px;cursor:pointer;background:var(--soft);transition:.15s}
+.drop:hover,.drop.on{border-color:var(--gold);background:var(--card)}
+.drop svg{width:34px;height:34px;color:var(--gold)}
+.drop small{display:block;color:var(--mut)}
+input[type=file]{display:none}
+.row{display:flex;gap:8px;align-items:stretch}
+.row input{flex:1;min-width:0;padding:12px;border:1px solid var(--bd);border-radius:10px;background:var(--soft);color:var(--fg);font:inherit;text-align:center}
+.row span{display:grid;place-items:center;padding:0 14px;border:1px solid var(--bd);border-radius:10px;background:var(--soft);color:var(--mut);font-weight:600}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chips button{margin:0;width:auto;padding:6px 14px;border:1px solid var(--bd);background:var(--card);color:var(--fg);font:.85rem inherit;border-radius:20px}
+.chips button:hover{border-color:var(--gold)}
+button{font:600 1rem inherit;cursor:pointer}
+.main-btn{width:100%;margin-top:20px;padding:13px;border:0;border-radius:12px;background:var(--ac);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .main-btn{color:#14202e}}
+:root[data-theme="dark"] .main-btn{color:#14202e}
+.main-btn:hover:not(:disabled){background:var(--ac2)}
+.main-btn:disabled{opacity:.45;cursor:default}
+.bar{height:6px;border-radius:3px;background:var(--bd);margin-top:16px;overflow:hidden;display:none}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}
+#log{margin-top:10px;font-size:.85rem;color:var(--mut);white-space:pre-line}
+#out{display:none;margin-top:18px;border-top:1px solid var(--bd);padding-top:18px}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;text-align:center}
+.stats div{background:var(--soft);border:1px solid var(--bd);border-radius:10px;padding:10px 4px}
+.stats b{display:block;font-size:1.05rem}.stats span{font-size:.75rem;color:var(--mut)}
+#msg{margin-top:10px;font-size:.88rem}.ok{color:var(--ok)}.er{color:var(--er)}
+.dl{width:100%;margin-top:14px;padding:13px;border:2px solid var(--gold);background:transparent;color:var(--fg);border-radius:12px}
+.dl:hover{background:var(--gold);color:#fff}
+.note{color:var(--mut);font-size:.78rem;margin:14px 0 0;text-align:center}
+footer{text-align:center;color:var(--mut);font-size:.8rem;padding:6px 16px 20px}
+footer b{color:var(--fg)}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">
+<svg viewBox="0 0 100 100" aria-hidden="true">
+<circle cx="50" cy="50" r="47" fill="#0f2444" stroke="#b8975a" stroke-width="3"/>
+<circle cx="50" cy="50" r="40" fill="none" stroke="#b8975a" stroke-width=".8" opacity=".7"/>
+<g stroke="#d9c08c" stroke-width="3" stroke-linecap="round" fill="none">
+<path d="M50 24v46"/><path d="M36 74h28"/><path d="M28 32h44"/>
+<path d="M28 32l-9 20M28 32l9 20M72 32l-9 20M72 32l9 20" stroke-width="1.6"/>
+</g>
+<path d="M17 52h22a11 7 0 0 1-22 0z" fill="#b8975a"/>
+<path d="M61 52h22a11 7 0 0 1-22 0z" fill="#b8975a"/>
+<circle cx="50" cy="22" r="3.5" fill="#d9c08c"/>
+</svg>
+<div><b>الأستاذ / فاروق عباس</b><span>المحامي</span></div>
+</div>
+</header>
+<main>
+<div class="card">
+<h1>مصغّر ملفات PDF</h1>
+<p class="sub">حدّد الحجم المطلوب وسيتم تصغير الملف إليه. المعالجة تتم داخل متصفحك دون رفع الملف لأي جهة.</p>
+
+<div class="step"><i>1</i>اختيار الملف</div>
+<label class="drop" id="dz" for="f">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 17v-6M9.5 13.5 12 11l2.5 2.5"/></svg>
+<div id="fn">اضغط لاختيار ملف PDF أو اسحبه إلى هنا</div>
+<small id="fs"></small>
+</label>
+<input type="file" id="f" accept="application/pdf,.pdf">
+
+<div class="step"><i>2</i>الحجم المطلوب</div>
+<div class="row"><input type="number" id="t" min="10" inputmode="numeric" placeholder="مثال: 500"><span>كيلوبايت</span></div>
+<div class="chips" id="chips"><button data-v="200">200</button><button data-v="500">500</button><button data-v="1000">1000</button><button data-v="2000">2000</button></div>
+
+<button class="main-btn" id="go" disabled>تصغير الملف</button>
+<div class="bar" id="bar"><i id="bi"></i></div>
+<div id="log"></div>
+
+<div id="out">
+<div class="stats"><div><b id="s1">-</b><span>قبل</span></div><div><b id="s2">-</b><span>بعد</span></div><div><b id="s3">-</b><span>توفير</span></div></div>
+<div id="msg"></div>
+<button class="dl" id="dl">تحميل الملف بعد التصغير</button>
+</div>
+<p class="note">الضغط يحوّل الصفحات إلى صور مضغوطة، لذلك قد لا يكون النص قابلًا للتحديد في النسخة الصغيرة. يُنصح بالاحتفاظ بالأصل.</p>
+</div>
+</main>
+<footer>جميع الحقوق محفوظة © <b>الأستاذ فاروق عباس المحامي</b></footer>
+
+<script src="libs/pdf.min.js"></script>
+<script src="libs/jspdf.umd.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc="libs/pdf.worker.min.js";
+const LV=[[150,.8],[120,.7],[96,.6],[72,.5],[60,.4],[48,.3],[36,.22],[30,.18]];
+let file=null,buf=null,out=null,outName="";
+const kb=n=>Math.round(n/1024).toLocaleString("en")+" KB";
+
+function ready(){$("go").disabled=!(file&&parseFloat($("t").value)>0)}
+async function pick(f){
+  if(!f)return;
+  if(!/\.pdf$/i.test(f.name)&&f.type!=="application/pdf"){$("fn").textContent="الملف المختار ليس PDF";return}
+  file=f;buf=await f.arrayBuffer();out=null;
+  $("fn").textContent=f.name;$("fs").textContent="الحجم الحالي: "+kb(f.size);
+  $("out").style.display="none";$("log").textContent="";ready();
+}
+$("f").onchange=e=>pick(e.target.files[0]);
+$("t").oninput=ready;
+$("chips").onclick=e=>{const v=e.target.dataset&&e.target.dataset.v;if(v){$("t").value=v;ready()}};
+const dz=$("dz");
+["dragover","dragenter"].forEach(n=>dz.addEventListener(n,e=>{e.preventDefault();dz.classList.add("on")}));
+["dragleave","drop"].forEach(n=>dz.addEventListener(n,e=>{e.preventDefault();dz.classList.remove("on")}));
+dz.addEventListener("drop",e=>pick(e.dataTransfer.files[0]));
+
+async function conv(dpi,q,onPage){
+  const pdf=await pdfjsLib.getDocument({data:buf.slice(0),cMapUrl:"libs/cmaps/",cMapPacked:true,standardFontDataUrl:"libs/standard_fonts/"}).promise;
+  let doc=null;
+  for(let i=1;i<=pdf.numPages;i++){
+    const pg=await pdf.getPage(i);
+    const v1=pg.getViewport({scale:1}),v=pg.getViewport({scale:dpi/72});
+    const c=document.createElement("canvas");c.width=Math.ceil(v.width);c.height=Math.ceil(v.height);
+    const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);
+    await pg.render({canvasContext:x,viewport:v}).promise;
+    const img=c.toDataURL("image/jpeg",q);
+    const o=v1.width>v1.height?"l":"p";
+    if(!doc)doc=new jspdf.jsPDF({orientation:o,unit:"pt",format:[v1.width,v1.height],compress:true});
+    else doc.addPage([v1.width,v1.height],o);
+    doc.addImage(img,"JPEG",0,0,v1.width,v1.height,undefined,"FAST");
+    c.width=c.height=0;onPage(i,pdf.numPages);
+  }
+  return doc.output("blob");
+}
+
+$("go").onclick=async()=>{
+  const target=parseFloat($("t").value);
+  $("go").disabled=true;$("out").style.display="none";out=null;
+  $("bar").style.display="block";let best=null;
+  try{
+    for(let i=0;i<LV.length;i++){
+      const [d,q]=LV[i];
+      $("log").textContent="جارٍ المعالجة، المحاولة "+(i+1)+" من "+LV.length+" ...";
+      const b=await conv(d,q,(p,n)=>{$("bi").style.width=(p/n*100)+"%"});
+      if(!best||b.size<best.size)best=b;
+      if(b.size<=target*1024)break;
+    }
+    out=best;outName=file.name.replace(/\.pdf$/i,"")+"_small.pdf";
+    const saved=Math.round(100-out.size/file.size*100);
+    $("s1").textContent=kb(file.size);$("s2").textContent=kb(out.size);$("s3").textContent=(saved>0?saved:0)+"%";
+    const miss=out.size>target*1024;
+    $("msg").className=miss?"er":"ok";
+    $("msg").textContent=out.size>=file.size
+      ?"الملف الأصلي أصغر من الناتج أو مساوٍ له، لذلك يُفضّل استخدام الأصل."
+      :miss?"تعذّر الوصول إلى "+target+" كيلوبايت، وهذا أقل حجم ممكن لهذا الملف."
+           :"تم الوصول إلى الحجم المطلوب.";
+    $("out").style.display="block";$("log").textContent="";
+  }catch(e){
+    $("log").textContent="";$("out").style.display="block";
+    $("msg").className="er";$("msg").textContent="حدث خطأ: "+(e&&e.message||e);
+    $("dl").style.display="none";
+  }
+  $("bar").style.display="none";$("bi").style.width="0";ready();
+};
+
+function b64(u8){let s="";for(let i=0;i<u8.length;i+=0x8000)s+=String.fromCharCode.apply(null,u8.subarray(i,i+0x8000));return btoa(s)}
+$("dl").onclick=async()=>{
+  if(!out)return;
+  try{
+    if(window.AndroidBridge&&AndroidBridge.beginSave){
+      const u8=new Uint8Array(await out.arrayBuffer());
+      const CH=393216; // مضاعف لـ 3 بايت لسلامة Base64
+      AndroidBridge.beginSave(outName);
+      for(let o=0;o<u8.length;o+=CH){
+        if(!AndroidBridge.appendChunk(b64(u8.subarray(o,o+CH))))throw new Error("تعذّر تجهيز الملف للحفظ");
+      }
+      AndroidBridge.commitSave();
+      return;
+    }
+    const a=document.createElement("a");
+    a.href=URL.createObjectURL(out);a.download=outName;
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+  }catch(e){$("msg").className="er";$("msg").textContent="فشل التحميل: "+(e&&e.message||e)}
+};
+</script>
+</body>
+</html>
